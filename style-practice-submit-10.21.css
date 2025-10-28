@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  background-color: #fff7cc; /* 浅黄色背景 */
+  font-family: 'Courier New', Courier, monospace;
+  height: 100vh;
+  position: relative;
+}
+
+
+h1 {
+    font-size: 50px;
+  text-align: center;
+  margin-top: 70px; /* 原来 40 改成 30 */
+  margin-bottom: 100px; /* 更小的下间距 */
+}
+
+
+.container {
+  position: relative;
+  width: 80%;
+  height: 50vh; /* 两块等高 */
+  margin: 0 auto; /* 居中 */
+}
+
+/* 左右两块灰背景 */
+.left-box,
+.right-box {
+  position: absolute;
+  top: 0;
+  width: 45%;
+  height: 100%;
+  background-color: #efe5cb;
+  box-sizing: border-box;
+}
+
+/* 左边块靠左，右边块靠右 */
+.left-box { left: 0; }
+.right-box { right: 0; }
+
+/* 左边图片：略缩小 + 完全居中 */
+.left-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.left-box img {
+  width: 40%;   /* 控制图片相对 div 的大小 */
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* 右边文字区域 */
+.right-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 35px;
+  text-align: left;
+  overflow: hidden;
+}
